@@ -1,0 +1,13 @@
+{
+  "schema": "bf16-parser-diagnostic-attempt-snapshot-v1",
+  "status": "preserved_failed_before_generation",
+  "sealed_at_utc": "2026-07-18T07:09:00Z",
+  "source_root": "/home/ec2-user/code/namazu_quality/jfbench/data/recovery/bf16-parser-diag-fp8kv-tokenspeed-20260718T0540Z",
+  "runner_sha256": "47080832c577da079bdac3c21cf377c56f62d4340be725f8e87b0f4a533c7130",
+  "manifest_sha256": "a0b90a6afa31d20f9479159f655a89dbe9f2bb7e64afb848523c71c9217e7bfc",
+  "manifested_file_count": 5,
+  "generation_requests_started": 0,
+  "original_http_response_body_preserved": false,
+  "manual_reproductions_are_separate_evidence": true,
+  "failure": "POST /v1/tokenize failed while ORJSON serialized tokenizer.model_max_length outside the 64-bit integer range"
+}

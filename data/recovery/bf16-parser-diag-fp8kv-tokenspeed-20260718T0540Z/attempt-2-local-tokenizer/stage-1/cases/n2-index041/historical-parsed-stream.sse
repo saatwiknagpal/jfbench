@@ -1,0 +1,518 @@
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359547,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":null,"role":"assistant","content":""},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359547,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"{\n"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359547,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" "},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359547,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" \""},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359547,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"説"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359548,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"明"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359548,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"\":"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359548,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" \""},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359548,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"ば"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359548,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"ね"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359548,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"振"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359549,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"り"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359549,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"子"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359549,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"の"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359549,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"力学"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359549,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"を"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359549,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"解析"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359550,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"する"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359550,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"。"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359550,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"質"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359550,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"量"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359550,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"m"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359550,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"の"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359551,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"物体"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359551,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"が"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359551,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"ば"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359551,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"ね"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359551,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"定"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359551,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"数"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359551,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"k"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359552,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"で"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359552,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"吊"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359552,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"られ"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359552,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"、"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359553,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"減"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359553,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"衰"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359553,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"係"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359553,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"数"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359553,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"c"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359553,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"が"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359554,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"働"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359554,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"く"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359554,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"系"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359554,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"を"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359554,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"想"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359555,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"定"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359555,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"する"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359555,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"。"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359555,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"\",\n"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359555,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" "},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359555,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" \""},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359556,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"定"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359556,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"義"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359556,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"\":"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359556,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" \""},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359556,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"変"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359556,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"位"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359556,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"を"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359557,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"x"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359557,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"、"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359557,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"時間"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359557,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"を"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359557,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"t"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359557,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"と"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359558,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"する"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359558,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"。"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359558,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"ニュ"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359558,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"ート"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359558,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"ンの"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359558,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"運"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359559,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"動"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359559,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"法"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359559,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"則"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359559,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"より"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359559,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"、"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359560,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"力"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359560,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"の"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359560,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"釣"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359560,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"り"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359560,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"合"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359560,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"い"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359561,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"を"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359561,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"考"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359561,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"慮"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359561,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"する"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359561,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"。"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359562,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"\",\n"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359562,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" "},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359562,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" \""},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359562,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"公式"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359562,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"\":"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359562,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" \""},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359563,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"m"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359563,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" *"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359563,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" ("},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359563,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"d"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359563,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"^"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359563,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"2"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359564,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"x"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359564,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" /"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359564,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" dt"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359564,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"^"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359564,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"2"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359564,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":")"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359565,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" +"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359565,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" c"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359565,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" *"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359565,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" ("},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359565,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"dx"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359565,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" /"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359566,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" dt"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359566,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":")"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359566,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" +"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359566,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" k"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359566,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" *"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359566,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" x"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359567,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" ="},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359567,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" "},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359567,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"0"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359567,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"\",\n"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359567,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" "},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359567,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" \""},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359568,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"減"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359568,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"衰"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359568,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"無"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359568,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"\":"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359568,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" \""},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359568,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"c"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359569,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"が"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359569,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"零"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359569,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"の"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359569,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"時"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359569,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"、"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359569,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"式"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359570,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"は"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359570,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"m"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359570,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" *"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359570,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" x"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359570,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"''"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359570,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" +"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359571,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" k"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359571,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" *"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359571,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" x"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359571,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" ="},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359571,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" "},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359571,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"0"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359572,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"となる"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359572,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"。"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359572,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"角"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359572,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"振"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359572,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"動"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359572,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"数"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359573,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"は"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359573,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"ω"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359573,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" ="},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359573,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" sqrt"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359573,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"(k"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359573,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"/m"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359574,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":")"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359574,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"で"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359574,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"表"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359574,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"される"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359574,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"。"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359574,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"\",\n"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359574,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" "},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359575,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" \""},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359575,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"減"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359575,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"衰"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359575,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"有"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359575,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"\":"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359576,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" \""},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359576,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"c"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359576,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"が"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359576,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"非"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359576,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"零"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359576,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"の"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359577,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"時"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359577,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"、"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359577,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"固有"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359577,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"角"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359577,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"振"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359577,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"動"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359578,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"数"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359578,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"ω"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359578,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"_d"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359578,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" ="},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359578,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" sqrt"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359578,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"("},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359579,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"ω"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359579,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"^"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359579,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"2"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359579,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" -"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359579,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" ("},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359579,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"c"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359580,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"/"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359580,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"2"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359580,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"m"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359580,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":")^"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359580,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"2"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359581,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":")"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359581,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"を"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359581,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"用"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359581,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"い"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359581,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"る"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359582,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"。"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359582,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"解"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359582,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"は"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359582,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"減"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359583,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"衰"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359583,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"振"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359583,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"動"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359583,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"を"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359583,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"示"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359583,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"す"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359584,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"。"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359584,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"\",\n"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359584,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" "},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359584,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" \""},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359584,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"結"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359584,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"論"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359585,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"\":"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359585,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":" \""},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359585,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"自"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359585,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"励"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359585,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"振"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359585,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"動"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359586,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"は"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359586,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"外部"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359586,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"入力"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359586,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"無"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359586,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"し"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359586,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"で"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359587,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"起"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359587,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"こ"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359587,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"る"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359587,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"現"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359587,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"象"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359587,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"であり"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359588,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"、"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359588,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"減"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359588,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"衰"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359588,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"の"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359588,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"有"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359588,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"無"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359589,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"が"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359589,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"周"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359589,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"波"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359589,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"数"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359589,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"特性"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359589,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"を"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359590,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"変"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359590,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"化"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359590,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"させ"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359590,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"る"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359590,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"。\"\n"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359590,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":"}"},"logprobs":null,"finish_reason":null,"matched_stop":null}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359591,"model":"SakanaAI/Namazu-BF16","choices":[{"index":0,"delta":{"reasoning_content":null},"logprobs":null,"finish_reason":"stop","matched_stop":163586}]}
+
+data: {"id":"afa565481d224508bce1d9e193085dfc","object":"chat.completion.chunk","created":1784359591,"model":"SakanaAI/Namazu-BF16","choices":[],"usage":{"prompt_tokens":149,"total_tokens":414,"completion_tokens":265,"prompt_tokens_details":null,"reasoning_tokens":265}}
+
+data: [DONE]
+

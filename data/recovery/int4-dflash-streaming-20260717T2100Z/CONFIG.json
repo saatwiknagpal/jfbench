@@ -1,0 +1,62 @@
+{
+  "frozen": {
+    "path": "/home/ec2-user/code/namazu_quality/jfbench/data/jfbench_frozen_v3_seed42/test.jsonl.zst",
+    "sha256": "fa28dca73559e5920774c51b448cb2313456e35890a43e4b243c869ce877967b"
+  },
+  "generation": {
+    "endpoint": "https://modal-labs-cust-sakana--namazu-int4-dflash-server.us-west.modal.direct/v1",
+    "immutable_records": [
+      "attempt start",
+      "attempt final",
+      "first-success selection"
+    ],
+    "max_attempts": 3,
+    "max_concurrency": 8,
+    "model": "SakanaAI/Namazu-INT4",
+    "model_seed": null,
+    "model_short": "Namazu-INT4-DFlash-frozen-v3",
+    "parameters": {
+      "chat_template_kwargs": {
+        "thinking": true
+      },
+      "max_tokens": 32000,
+      "n": 1,
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "temperature": 0.6,
+      "top_p": 0.95
+    },
+    "selection_rule": "first successfully delivered response; no content or score inspection",
+    "timeout_seconds": 10800,
+    "transport": "OpenAI-compatible SSE streaming with usage"
+  },
+  "judge": {
+    "endpoint": "https://modal-labs-saatwik-dev--ep-gpt-oss-120b-server.us-west.modal.direct/v1",
+    "hard_target_network_guard": true,
+    "model": "openai/gpt-oss-120b",
+    "override": true,
+    "reasoning_effort": "medium",
+    "timeout_seconds": 1200,
+    "with_eval": true,
+    "with_generate": false
+  },
+  "output_directory": "/home/ec2-user/code/namazu_quality/jfbench/data/benchmark_results/kimi-k2.6-int4-dflash-frozen-v3-seed42",
+  "rows_per_tier": {
+    "1": 200,
+    "2": 200,
+    "4": 200,
+    "8": 200
+  },
+  "run_directory": "/home/ec2-user/code/namazu_quality/jfbench/data/recovery/int4-dflash-streaming-20260717T2100Z",
+  "runner_script": "/home/ec2-user/code/namazu_quality/jfbench/data/recovery/int4-dflash-streaming-20260717T2100Z/run_int4_dflash_streaming_eval.py",
+  "runner_script_sha256": "15e93e999947ea9f94017689c04d121f3eebb6c512b0af80612d104f0989e1d5",
+  "schema": "int4-dflash-frozen-jfbench-config-v1",
+  "tiers": [
+    1,
+    2,
+    4,
+    8
+  ]
+}

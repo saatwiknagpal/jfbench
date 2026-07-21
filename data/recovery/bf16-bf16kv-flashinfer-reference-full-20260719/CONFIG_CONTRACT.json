@@ -1,0 +1,99 @@
+{
+  "bound_implementation": {
+    "evidence_extractor": "/home/ec2-user/code/namazu_quality/jfbench/data/recovery/bf16-bf16kv-flashinfer-reference-gate-20260719/attempt-2-reviewed/run_bf16_reference_gate_v2.py",
+    "evidence_extractor_sha256": "0059572053dea9809a4e5198692f41b51164fdf4c4b454ce26a0e4dfd0bde0be",
+    "generation_judge_engine": "/home/ec2-user/code/namazu_quality/jfbench/data/recovery/int4-dflash-streaming-20260717T2100Z/run_int4_dflash_streaming_eval.py",
+    "generation_judge_engine_sha256": "15e93e999947ea9f94017689c04d121f3eebb6c512b0af80612d104f0989e1d5",
+    "runner": "/home/ec2-user/code/namazu_quality/jfbench/data/recovery/bf16-bf16kv-flashinfer-reference-full-20260719/run_bf16_reference_full_eval.py"
+  },
+  "deployment": {
+    "attention_backend": "flashinfer",
+    "checkpoint": "cust-sakana:kimi-k2.6:/bf16/Namazu_Kimi_BF16",
+    "gpu": "8xB300",
+    "kv_cache": "bfloat16",
+    "modal_app_id": "ap-UxtXZ5nKZtnzMoBFZSJjw2",
+    "modal_function_id": "fu-cNIUYwofqWysnUiOzPkFRt",
+    "moe_runner_backend": "triton",
+    "observed_container_at_deploy": "ta-01KXVVKY5PTC0467FA6BYEJN5R",
+    "serve_path": "/home/ec2-user/code/namazu/autoinference/deployments/namazu_bf16_bf16kv_8xb300_reference/serve.py",
+    "serve_sha256": "8e7257fbdff0b315ffa3caa94e35876f5ec49c751ca37b8c308df8c9f4244762",
+    "sglang_commit": "d01bd99bf2d8aadb1b7f8c76ed6ca534337cb6c3",
+    "weights": "bfloat16"
+  },
+  "frozen_dataset": {
+    "path": "/home/ec2-user/code/namazu_quality/jfbench/data/jfbench_frozen_v3_seed42/test.jsonl.zst",
+    "rows_per_tier": 200,
+    "sha256": "fa28dca73559e5920774c51b448cb2313456e35890a43e4b243c869ce877967b",
+    "tiers": [
+      1,
+      2,
+      4,
+      8
+    ]
+  },
+  "generation": {
+    "endpoint": "https://modal-labs-cust-sakana--namazu-bf16-bf16kv-8xb300-refere-e101ad.us-west.modal.direct/v1/chat/completions",
+    "model": "SakanaAI/Namazu-BF16-BF16KV-Reference",
+    "model_seed": "absent",
+    "never_retry_for": [
+      "empty final content",
+      "finish_reason=length",
+      "model output behavior",
+      "model identity mismatch",
+      "parser/evidence mismatch"
+    ],
+    "parameters": {
+      "chat_template_kwargs": {
+        "thinking": true
+      },
+      "frequency_penalty": 0,
+      "logprobs": true,
+      "max_tokens": 32000,
+      "n": 1,
+      "presence_penalty": 0,
+      "return_meta_info": true,
+      "return_prompt_token_ids": true,
+      "separate_reasoning": true,
+      "skip_special_tokens": false,
+      "stream": false,
+      "stream_reasoning": true,
+      "temperature": 0.6,
+      "tool_choice": "none",
+      "top_logprobs": 0,
+      "top_p": 0.95
+    },
+    "parser_policy": "exact or boundary-whitespace equivalence accepted; parser_inconclusive, forbidden tool marker, count/prompt/model mismatch halt the run",
+    "prompt_input": "messages-only; input_ids absent",
+    "raw_response": "immutable response envelope plus exact body bytes",
+    "request_count": 800,
+    "retry_only": "transport/non-200/invalid-JSON delivery failure",
+    "same_response_evidence": [
+      "parsed content and reasoning_content",
+      "exact output token IDs",
+      "response prompt_token_ids",
+      "finish/matched-stop/count invariants",
+      "joint token-ID decode and conservative Kimi parser comparison"
+    ],
+    "selection": "earliest complete HTTP-200 JSON delivery",
+    "serial_concurrency": 1,
+    "transport_attempts_max": 3
+  },
+  "judge": {
+    "endpoint": "https://modal-labs-saatwik-dev--ep-gpt-oss-120b-server.us-west.modal.direct/v1",
+    "hard_target_network_guard": true,
+    "model": "openai/gpt-oss-120b",
+    "phase": "per tier after immutable target generation",
+    "reasoning_effort": "medium",
+    "with_generate": false
+  },
+  "positive_gate_required_before_any_official_request": {
+    "required_completed_calls": 50,
+    "required_decision": "PROCEED_TO_OFFICIAL_800_JFBENCH",
+    "required_endpoint": "https://modal-labs-cust-sakana--namazu-bf16-bf16kv-8xb300-refere-e101ad.us-west.modal.direct",
+    "required_model": "SakanaAI/Namazu-BF16-BF16KV-Reference",
+    "required_outcome": "complete",
+    "reviewed_runner": "/home/ec2-user/code/namazu_quality/jfbench/data/recovery/bf16-bf16kv-flashinfer-reference-gate-20260719/attempt-2-reviewed/run_bf16_reference_gate_v2.py",
+    "reviewed_runner_sha256": "0059572053dea9809a4e5198692f41b51164fdf4c4b454ce26a0e4dfd0bde0be"
+  },
+  "schema": "bf16-reference-official-jfbench-contract-v1"
+}

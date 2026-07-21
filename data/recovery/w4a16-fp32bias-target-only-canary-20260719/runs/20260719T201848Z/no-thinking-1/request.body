@@ -1,0 +1,1 @@
+{"chat_template_kwargs":{"thinking":false},"max_tokens":64,"messages":[{"content":"Output exactly the capital of Japan, then \" | \", then the value of 7×8. Output nothing else.","role":"user"}],"model":"SakanaAI/Namazu-NVFP4-W4A16-FP32Bias-TargetOnly","reasoning_effort":"none","seed":42,"stream":false,"temperature":0,"top_p":1}

@@ -1,0 +1,149 @@
+{# ─────────────────────────────────────────────────────────────────────────
+   Kimi K2.6 chat template — TRAINING-TIME OVERRIDE
+   ─────────────────────────────────────────────────────────────────────────
+
+   This file is a near-identical copy of the upstream Kimi K2.6 chat template
+   (chat_template.jinja under the moonshotai/Kimi-K2.6 HuggingFace snapshot)
+   with one substantive template change:
+
+      OLD (upstream): {%- set preserve_thinking = preserve_thinking | default(false) -%}
+      NEW (override): {%- set preserve_thinking = preserve_thinking | default(true) -%}
+
+   ── Why this exists ────────────────────────────────────────────────────────
+   The upstream K2.6 template gained a `preserve_thinking` namespace variable
+   that, when true, routes every assistant turn through the suffix branch and
+   thus retains `reasoning_content` (vs. the upstream default which empties
+   `<think></think>` for history turns). For SFT TRAINING, every assistant turn
+   in our training data is a completed history turn, so we MUST preserve the
+   reasoning to actually supervise it. The default(false) drops it.
+   K2.6's tokenizer wrapper may still pass preserve_thinking=False explicitly
+   unless callers override it, so Bridge's training/data-prep paths MUST pass
+   preserve_thinking=True. This template default is a guardrail, not the only
+   mechanism.
+
+   ── Inference deployment ──────────────────────────────────────────────────
+   This file MUST be shipped alongside the trained model snapshot (copied as
+   `chat_template.jinja` into the export directory and/or the chat_template
+   field of `tokenizer_config.json`). vLLM and SGLang both auto-load it. Any
+   train/serve template mismatch will silently degrade inference quality.
+
+   ── Upstream provenance ────────────────────────────────────────────────────
+   Verified against the HuggingFace snapshot of:
+     repo:     moonshotai/Kimi-K2.6
+     snapshot: bc8e704bad1700655b79360609fc1d6f887ce768
+     file:     chat_template.jinja
+   When upstream Kimi K2.6 is updated, re-diff against the new template,
+   re-apply the 1-line change, and bump the snapshot SHA above.
+─────────────────────────────────────────────────────────────────────────── #}
+{%- macro render_content(msg) -%}
+    {%- set c = msg.get('content') -%}
+    {%- if c is string -%}
+      {{ c }}
+    {%- elif c is not none -%}
+      {% for content in c -%}
+        {% if content['type'] == 'image' or content['type'] == 'image_url' -%}
+          <|media_begin|>image<|media_content|><|media_pad|><|media_end|>
+        {% elif content['type'] == 'video' or content['type']== 'video_url'-%}
+          <|kimi_k25_video_placeholder|>
+        {% else -%}
+          {{ content['text'] }}
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endif -%}
+{%- endmacro -%}
+
+{% macro set_roles(message) -%}
+  {%- set role_name =  message.get('name') or  message['role'] -%}
+  {%- if message['role'] == 'user' -%}
+    <|im_user|>{{role_name}}<|im_middle|>
+  {%- elif message['role'] == 'assistant' -%}
+    <|im_assistant|>{{role_name}}<|im_middle|>
+  {%- else -%}
+    <|im_system|>{{role_name}}<|im_middle|>
+  {%- endif -%}
+{%- endmacro -%}
+
+
+{%- macro render_toolcalls(message) -%}
+  <|tool_calls_section_begin|>
+  {%- for tool_call in message['tool_calls'] -%}
+    {%- set formatted_id = tool_call['id'] -%}
+    <|tool_call_begin|>{{ formatted_id }}<|tool_call_argument_begin|>{% if tool_call['function']['arguments'] is string %}{{ tool_call['function']['arguments'] }}{% else %}{{ tool_call['function']['arguments'] | tojson }}{% endif %}<|tool_call_end|>
+  {%- endfor -%}
+  <|tool_calls_section_end|>
+{%- endmacro -%}
+
+
+{%- set preserve_thinking = preserve_thinking | default(true) -%}
+{# Find last non-tool-call assistant message. If preserve_thinking, keep -1 so hist is empty and all msgs use suffix (retain reasoning). #}
+{%- set ns = namespace(last_non_tool_call_assistant_msg=-1) -%}
+{%- if not preserve_thinking -%}
+{%- for idx in range(messages|length-1, -1, -1) -%}
+    {%- if messages[idx]['role'] == 'assistant' and not messages[idx].get('tool_calls') -%}
+        {%- set ns.last_non_tool_call_assistant_msg = idx -%}
+        {%- break -%}
+    {%- endif -%}
+{%- endfor -%}
+{%- endif -%}
+
+{# split all messages into history & suffix, reasoning_content in suffix should be reserved.#}
+{%- set hist_msgs = messages[:ns.last_non_tool_call_assistant_msg+1] -%}
+{%- set suffix_msgs = messages[ns.last_non_tool_call_assistant_msg+1:] -%}
+
+{%- if tools -%}
+  {%- if tools_ts_str -%}
+    <|im_system|>tool_declare<|im_middle|>{{ tools_ts_str }}<|im_end|>
+  {%- else -%}
+    <|im_system|>tool_declare<|im_middle|>{{ tools | tojson(separators=(',', ':')) }}<|im_end|>
+  {%- endif -%}
+{%- endif -%}
+
+
+{%- for message in hist_msgs -%}
+  {{set_roles(message)}}
+  {%- if message['role'] == 'assistant' -%}
+    <think></think>{{render_content(message)}}
+    {%- if message.get('tool_calls') -%}
+      {{render_toolcalls(message)}}
+    {%- endif -%}
+  {%- elif message['role'] == 'tool' -%}
+    {%- set tool_call_id = message.tool_call_id -%}
+    ## Return of {{ tool_call_id }}
+{{render_content(message)}}
+  {%- elif message['content'] is not none -%}
+    {{render_content(message)}}
+  {%- endif -%}
+  <|im_end|>
+{%- endfor -%}
+
+{%- for message in suffix_msgs -%}
+  {{set_roles(message)}}
+  {%- if message['role'] == 'assistant' -%}
+    {%- if thinking is defined and thinking is false and preserve_thinking is false -%}
+    <think></think>{{render_content(message)}}
+    {%- else -%}
+    {%- set rc = message.get('reasoning', message.get('reasoning_content', '')) -%}
+    <think>{{rc}}</think>{{render_content(message)}}
+    {%- endif -%}
+    {%- if message.get('tool_calls') -%}
+     {{render_toolcalls(message)}}
+    {%- endif -%}
+  {%- elif message['role'] == 'tool' -%}
+    {%- set tool_call_id = message.tool_call_id -%}
+    ## Return of {{ tool_call_id }}
+{{render_content(message)}}
+  {%- elif message['content'] is not none -%}
+    {{render_content(message)}}
+  {%- endif -%}
+  <|im_end|>
+{%- endfor -%}
+
+
+{%- if add_generation_prompt -%}
+  <|im_assistant|>assistant<|im_middle|>
+  {%- if thinking is defined and thinking is false -%}
+  <think></think>
+  {%- else -%}
+  <think>
+  {%- endif -%}
+{%- endif -%}

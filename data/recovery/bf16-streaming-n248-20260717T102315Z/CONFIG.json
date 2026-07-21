@@ -1,0 +1,154 @@
+{
+  "created_at_utc": "2026-07-17T18:47:53.999672+00:00",
+  "frozen": {
+    "path": "/home/ec2-user/code/namazu_quality/jfbench/data/jfbench_frozen_v3_seed42/test.jsonl.zst",
+    "sha256": "fa28dca73559e5920774c51b448cb2313456e35890a43e4b243c869ce877967b"
+  },
+  "generation": {
+    "attempt_policy": {
+      "current": {
+        "default_max_attempts": 3,
+        "overrides": [
+          {
+            "max_attempts": 4,
+            "prompt_index": 100,
+            "tier": 4
+          },
+          {
+            "max_attempts": 4,
+            "prompt_index": 155,
+            "tier": 4
+          }
+        ]
+      },
+      "original": {
+        "config_path": "/home/ec2-user/code/namazu_quality/jfbench/data/recovery/bf16-streaming-n248-20260717T102315Z/CONFIG.json",
+        "config_sha256": "f52868e343d2cca61808b645490185383b0de31c3e8603f8706510210ea91b65",
+        "default_max_attempts": 3,
+        "overrides": []
+      }
+    },
+    "endpoint": "https://modal-labs-cust-sakana--namazu-bf16-8xb300-jfbench-server.us-west.modal.direct/v1",
+    "max_attempts": 3,
+    "max_concurrency": 8,
+    "model": "SakanaAI/Namazu-BF16",
+    "model_seed": null,
+    "model_short": "Namazu-BF16-recovered-frozen-v3",
+    "parameters": {
+      "chat_template_kwargs": {
+        "thinking": true
+      },
+      "max_tokens": 32000,
+      "n": 1,
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "temperature": 0.6,
+      "top_p": 0.95
+    },
+    "recovery_exception": {
+      "path": "/home/ec2-user/code/namazu_quality/jfbench/data/recovery/bf16-streaming-n248-20260717T102315Z/RECOVERY_EXCEPTION-n4-index100.json",
+      "scope": {
+        "prompt_index": 100,
+        "tier": 4
+      },
+      "sha256": "b94a8dc28f455104208a04523d4c2f29af1a5ae185113069623556d8eaefbbdb"
+    },
+    "recovery_exceptions": [
+      {
+        "path": "/home/ec2-user/code/namazu_quality/jfbench/data/recovery/bf16-streaming-n248-20260717T102315Z/RECOVERY_EXCEPTION-n4-index100.json",
+        "scope": {
+          "prompt_index": 100,
+          "tier": 4
+        },
+        "sha256": "b94a8dc28f455104208a04523d4c2f29af1a5ae185113069623556d8eaefbbdb"
+      },
+      {
+        "path": "/home/ec2-user/code/namazu_quality/jfbench/data/recovery/bf16-streaming-n248-20260717T102315Z/RECOVERY_EXCEPTION-n4-index155.json",
+        "scope": {
+          "prompt_index": 155,
+          "tier": 4
+        },
+        "sha256": "da88f0014574421fc1bd486370faa6f1285463e5058998094974c63379fc0d1c"
+      }
+    ],
+    "selection_rule": "first successfully delivered response; no content or score inspection",
+    "transport": "OpenAI-compatible SSE streaming",
+    "transport_transitions": [
+      {
+        "from_max_concurrency": 1,
+        "path": "/home/ec2-user/code/namazu_quality/jfbench/data/recovery/bf16-streaming-n248-20260717T102315Z/N8_CONCURRENCY_TRANSITION.json",
+        "pre_transition_runner_script_sha256": "8c65c5aaefbfeaeed0077c0c92034d4cc2002d4c0d045525189d07ac44fc4e4f",
+        "scope": {
+          "active_attempt_number": 1,
+          "active_prompt_index": 0,
+          "selected_responses_before_transition": 0,
+          "tier": 8
+        },
+        "sha256": "1d44822fc286f792670ed63506a77ebafa7534ec42d2e6bc235679da7558b55c",
+        "to_max_concurrency": 8
+      },
+      {
+        "next_attempt": 3,
+        "path": "/home/ec2-user/code/namazu_quality/jfbench/data/recovery/bf16-streaming-n248-20260717T102315Z/N8_CONCURRENCY_TRANSITION-UNIT_RELAUNCH.json",
+        "scope": {
+          "active_attempt_number": 2,
+          "active_prompt_index": 0,
+          "selected_responses_before_final_restart": 0,
+          "tier": 8
+        },
+        "sha256": "61996e63fd13816ba92781db00e8f71da78b2b590c38a85352a04738ac963c35",
+        "to_max_concurrency": 8
+      }
+    ]
+  },
+  "immutable_n1": {
+    "artifact": "/home/ec2-user/code/namazu_quality/jfbench/data/benchmark_results/namazu-bf16-b300-frozen-v3-seed42-recovered/ifbench-test-1-Namazu-BF16-recovered-frozen-v3.jsonl",
+    "artifact_sha256": "cda86e5b3d4bdb55d76d3ae0d8de6cab647786134443736bc0a8dbaabc4f56d7",
+    "manifest": "/home/ec2-user/code/namazu_quality/jfbench/data/benchmark_results/namazu-bf16-b300-frozen-v3-seed42-recovered/SHA256SUMS",
+    "manifest_sha256": "366b38268153c04895f396d51e94665f9adfc16b02c2cbfcd211fda9229833d6"
+  },
+  "judge": {
+    "endpoint": "https://modal-labs-saatwik-dev--ep-gpt-oss-120b-server.us-west.modal.direct/v1",
+    "hard_target_network_guard": true,
+    "model": "openai/gpt-oss-120b",
+    "override": true,
+    "reasoning_effort": "medium",
+    "timeout_seconds": 1200,
+    "with_eval": true,
+    "with_generate": false
+  },
+  "old_runner_absence_proof": {
+    "checked_at_utc": "2026-07-17T18:47:53.999641+00:00",
+    "metrics": {
+      "http_chat_requests_active": 0.0,
+      "num_queue_reqs_tp0": 0.0,
+      "num_running_reqs_tp0": 0.0
+    },
+    "old_or_native_runners_found": [],
+    "old_runner_pids_checked": [
+      2517717,
+      2517719,
+      2517784
+    ],
+    "served_model_ids": [
+      "SakanaAI/Namazu-BF16"
+    ]
+  },
+  "output_directory": "/home/ec2-user/code/namazu_quality/jfbench/data/benchmark_results/namazu-bf16-b300-frozen-v3-seed42-recovered",
+  "rows_per_tier": {
+    "2": 200,
+    "4": 200,
+    "8": 200
+  },
+  "run_directory": "/home/ec2-user/code/namazu_quality/jfbench/data/recovery/bf16-streaming-n248-20260717T102315Z",
+  "runner_script": "/home/ec2-user/code/namazu_quality/jfbench/data/recovery/bf16-streaming-n248-20260717T102315Z/run_bf16_streaming_eval.py",
+  "runner_script_sha256": "753e788ae79bea12751b9e56de9a5b489a699d90455171a0270e50b06a6422be",
+  "schema": "bf16-streaming-n248-config-v1",
+  "tiers": [
+    2,
+    4,
+    8
+  ]
+}

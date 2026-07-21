@@ -1,0 +1,88 @@
+# BF16/BF16-KV native-streaming reference gate
+
+This directory defines a fresh 50-case evidence gate for the clean BF16 weights,
+BF16 KV cache, FlashInfer-attention reference. It is a transport and evidence
+integrity gate, not a benchmark score.
+
+The panel is byte-for-byte identical to the sealed predecessor panel: eight
+historical cases, two duplicate request canaries, and ten hash-ranked cases from
+each JFBench tier `n=1,2,4,8`. The runner locally renders the Kimi thinking chat
+template, sends exact `input_ids` to native SGLang `POST /generate`, and requests
+SSE with one-token stream intervals. Each of the 50 gate calls is serial. There
+are no retries, endpoint helper calls, model-list calls, or judge calls.
+
+The runner retains raw SSE bytes and validates HTTP status/content type, every
+prompt-ID echo, native output-ID stream semantics, one final finish reason,
+terminal `[DONE]`, completion-token counts, exact matched-stop handling, and a
+joint local decode of the exact output IDs. Any transport, SSE, schema, parser,
+or evidence mismatch fails closed.
+
+Kimi reasoning/content channels are reconstructed independently from token IDs
+with the exact precedence of the pinned public nonstream reasoning parser. If a
+`</think>` exists anywhere, it wins even when a tool marker appeared earlier:
+reasoning is the prefix before the first `</think>` and public content is its
+suffix. Only when `</think>` is absent does the first tool-section marker end
+reasoning and itself begin public content. Without either transition, public
+content is empty.
+
+Transition ordering is established from exact marker token IDs. Exported public
+channel text is then split from the jointly decoded server-presentation string,
+preserving the same boundary whitespace that the pinned public parser exposes;
+isolated token-slice decodes are retained only as explicitly named diagnostics.
+
+The compatibility contract is explicitly `separate_reasoning=true`,
+`tool_choice=none`, and no tools. Under that contract pinned `serving_chat.py`
+does not invoke its tool-call parser, so tool markers after `</think>` or in the
+tool-interruption fallback remain raw public content. The official-compatible
+export is named `OPENAI_TOOL_NONE_CONTENT_JUDGE_INPUTS.jsonl` to make that scope
+unambiguous. A separately labeled, non-official diagnostic export falls back to
+the public reasoning channel only when public content is empty.
+
+Normal `stop` outputs missing `</think>`, empty public-content strings, `length`
+finishes, and tool-marker model behavior are measured quality observations. They
+do not, by themselves, invalidate complete transport/evidence. A successful
+integrity gate exports all 50 pinned-public-parser content rows, including empty
+responses and untransformed tool markers, plus the separate recovered-channel
+diagnostic rows. This runner does not judge them.
+
+Native `/generate` responses do not expose the served-model name. `--model` is
+therefore recorded as an evidence label; deployment/checkpoint identity must be
+established separately before the live run.
+
+Offline workflow (all sockets are denied):
+
+```bash
+PY=/home/ec2-user/code/namazu_quality/jfbench/.venv/bin/python
+$PY run_bf16_reference_streaming_gate.py --preflight
+$PY run_bf16_reference_streaming_gate.py --self-test
+$PY run_bf16_reference_streaming_gate.py --seal-offline
+$PY run_bf16_reference_streaming_gate.py --verify-offline-seal
+```
+
+The optional schema canary makes exactly one short native request and seals it
+under `schema-canary-live/`. It is never reused as gate evidence:
+
+```bash
+$PY run_bf16_reference_streaming_gate.py \
+  --schema-canary \
+  --endpoint "$ENDPOINT" \
+  --model SakanaAI/Namazu-BF16-BF16KV-Reference \
+  --expected-runner-sha256 "$REVIEWED_SHA256"
+```
+
+Only after independent review of the sealed offline runner should the exact
+reviewed hash be used for the 50-call gate:
+
+```bash
+$PY run_bf16_reference_streaming_gate.py \
+  --run \
+  --endpoint "$ENDPOINT" \
+  --model SakanaAI/Namazu-BF16-BF16KV-Reference \
+  --timeout 7200 \
+  --expected-runner-sha256 "$REVIEWED_SHA256"
+```
+
+Live evidence is locally tamper-evident, made read-only, and bound to a write-once
+anchor outside its run directory. It is not cryptographically immutable on a
+host controlled by the same owner. Copy the printed anchor hash to an independent
+append-only system to make the evidence externally anchored.
